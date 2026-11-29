@@ -1,0 +1,37 @@
+name: Actualizar escáner
+
+on:
+  schedule:
+    - cron: "*/30 12-22 * * 1-5"   # cada 30 min, lunes a viernes, 12:00-22:59 UTC
+  workflow_dispatch:                # botón manual "Run workflow"
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  construir-y-publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ejecutar el escáner
+        run: python escaner_indices.py --json docs/data.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4
