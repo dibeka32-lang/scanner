@@ -2,8 +2,8 @@ name: Actualizar escáner
 
 on:
   schedule:
-    - cron: "*/30 12-22 * * 1-5"
-  workflow_dispatch:
+    - cron: "*/30 12-22 * * 1-5"   # cada 30 min, lunes a viernes, 12:00-22:59 UTC
+  workflow_dispatch:                # botón manual "Run workflow"
   push:
     branches: [main]
 

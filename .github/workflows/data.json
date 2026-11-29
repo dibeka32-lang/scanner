@@ -1,0 +1,227 @@
+{
+  "generado": "2026-11-28T23:38:03.717391+00:00",
+  "indices": {
+    "SPX": {
+      "score": 0.11910472478759976,
+      "sesgo": "NEUTRAL",
+      "bloques": {
+        "calendario": -0.16142052520195865,
+        "macro": -0.23638532110091742,
+        "noticias": 0.5440900655465619,
+        "tecnico": 0.48337900930477473
+      },
+      "aporte": {
+        "calendario": -0.048426157560587595,
+        "macro": -0.059096330275229356,
+        "noticias": 0.08161350983198429,
+        "tecnico": 0.14501370279143241
+      },
+      "tecnico": {
+        "precio": 128.6,
+        "sma20": 124.6,
+        "sma50": 122.89,
+        "sma200": 116.04,
+        "rsi": 75.0,
+        "momentum": 0.33
+      },
+      "titulares": [
+        [
+          4.153046689864624,
+          4.15,
+          "Wall Street rally as inflation cools"
+        ],
+        [
+          2.2008095521667643,
+          2.2,
+          "S&P 500 hits record high"
+        ],
+        [
+          2.0772876033947103,
+          -2.08,
+          "Fed officials sound hawkish on rate path"
+        ],
+        [
+          0.6168842876910549,
+          -0.62,
+          "Tech stocks rebound after selloff"
+        ]
+      ]
+    },
+    "NDX": {
+      "score": 0.061670480332862015,
+      "sesgo": "NEUTRAL",
+      "bloques": {
+        "calendario": -0.16142052520195865,
+        "macro": -0.23638532110091742,
+        "noticias": -0.2558818945439176,
+        "tecnico": 0.7044116404840485
+      },
+      "aporte": {
+        "calendario": -0.04035513130048966,
+        "macro": -0.07091559633027522,
+        "noticias": -0.038382284181587636,
+        "tecnico": 0.21132349214521454
+      },
+      "tecnico": {
+        "precio": 139.67,
+        "sma20": 137.86,
+        "sma50": 136.78,
+        "sma200": 131.62,
+        "rsi": 62.7,
+        "momentum": 0.46
+      },
+      "titulares": [
+        [
+          4.153046679469417,
+          4.15,
+          "Wall Street rally as inflation cools"
+        ],
+        [
+          3.0290554255466433,
+          -3.03,
+          "Nasdaq slump deepens on tariff fears"
+        ],
+        [
+          2.077287598195194,
+          -2.08,
+          "Fed officials sound hawkish on rate path"
+        ],
+        [
+          0.6168842861469741,
+          -0.62,
+          "Tech stocks rebound after selloff"
+        ]
+      ]
+    }
+  },
+  "divergencia": {
+    "anticipados": -0.25939999999999996,
+    "rezagados": -0.08700000000000001,
+    "texto": "Sin divergencia clara."
+  },
+  "senales": [
+    {
+      "bloque": "calendario",
+      "nombre": "IPC",
+      "tipo": "rezagado",
+      "valor": 0.4,
+      "prevision": 0.3,
+      "efecto": -0.909
+    },
+    {
+      "bloque": "calendario",
+      "nombre": "ISM/PMI",
+      "tipo": "anticipado",
+      "valor": 51.0,
+      "prevision": 49.5,
+      "efecto": 0.522
+    },
+    {
+      "bloque": "calendario",
+      "nombre": "Peticiones de subsidio",
+      "tipo": "anticipado",
+      "valor": 230.0,
+      "prevision": 220.0,
+      "efecto": -0.398
+    },
+    {
+      "bloque": "calendario",
+      "nombre": "Ventas minoristas",
+      "tipo": "coincidente",
+      "valor": 0.5,
+      "prevision": 0.3,
+      "efecto": 0.459
+    },
+    {
+      "bloque": "macro",
+      "nombre": "Rendimiento bono 2 años",
+      "tipo": "anticipado",
+      "peso": 1.5,
+      "efecto": 0.128
+    },
+    {
+      "bloque": "macro",
+      "nombre": "Tipo real 10 años",
+      "tipo": "anticipado",
+      "peso": 1.0,
+      "efecto": -0.432
+    },
+    {
+      "bloque": "macro",
+      "nombre": "Curva 10a-2a",
+      "tipo": "anticipado",
+      "peso": 0.5,
+      "efecto": -0.382
+    },
+    {
+      "bloque": "macro",
+      "nombre": "Spread high yield (estrés)",
+      "tipo": "anticipado",
+      "peso": 1.2,
+      "efecto": -0.283
+    },
+    {
+      "bloque": "macro",
+      "nombre": "VIX (miedo)",
+      "tipo": "anticipado",
+      "peso": 1.2,
+      "efecto": -0.58
+    },
+    {
+      "bloque": "macro",
+      "nombre": "Peticiones de subsidio",
+      "tipo": "anticipado",
+      "peso": 0.8,
+      "efecto": -0.517
+    },
+    {
+      "bloque": "macro",
+      "nombre": "Permisos de construcción",
+      "tipo": "anticipado",
+      "peso": 0.5,
+      "efecto": -0.216
+    },
+    {
+      "bloque": "macro",
+      "nombre": "Nóminas no agrícolas",
+      "tipo": "coincidente",
+      "peso": 0.8,
+      "efecto": -0.289
+    },
+    {
+      "bloque": "macro",
+      "nombre": "Tasa de paro",
+      "tipo": "rezagado",
+      "peso": 0.6,
+      "efecto": 0.018
+    },
+    {
+      "bloque": "macro",
+      "nombre": "IPC subyacente",
+      "tipo": "rezagado",
+      "peso": 0.8,
+      "efecto": 0.63
+    },
+    {
+      "bloque": "macro",
+      "nombre": "Diferencial 2a − Fed funds",
+      "tipo": "anticipado",
+      "peso": 2.0,
+      "efecto": -0.436
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "2026-11-30T23:38:03.702856+00:00",
+      "evento": "FOMC Meeting Minutes",
+      "prevision": "",
+      "implicacion": ""
+    },
+    {
+      "fecha": "2026-12-01T23:38:03.702856+00:00",
+      "evento": "Non-Farm Employment Change",
+      "prevision": "180K",
+      "implicacion": "si sale alto: bolsa ↑"
+    }
+  ]
+}
